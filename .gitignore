@@ -1,0 +1,4 @@
+node_modules
+.wrangler
+video/out
+video/*.jpg

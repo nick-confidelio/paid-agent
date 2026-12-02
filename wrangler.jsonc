@@ -1,0 +1,10 @@
+{
+  "name": "paid-agent",
+  "main": "src/index.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "ai": { "binding": "AI" },
+  "triggers": { "crons": ["0 * * * *"] },
+  "kv_namespaces": [{ "binding": "KV", "id": "0646690037084c589928c9ca4235dc4f" }]
+}
